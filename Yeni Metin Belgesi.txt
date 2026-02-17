@@ -1,0 +1,86 @@
+a=45
+b='hasan'
+def alper(arr):
+    try:
+        sayac = 0
+        while True:
+            x=A[sayac]
+            sayac+=1
+    except:
+        print(sayac)
+
+def alper2(arr):
+    try:
+        sayac=0
+        while True:
+            x+=1
+    except:
+        pass
+    return sayac
+
+
+
+
+
+
+
+
+
+from main import alper
+
+A=['Doğa','irem','Benan','Aslı','Benan','Aslı','irem','Benan']
+alper(A)
+
+def trade(rsi):
+    if rsi<20:
+        print('________ALIM YAPILDI')
+    elif rsi>80:
+        print('satış yapıldı___________')
+        else:
+        print('=====POZİSYONUNU KORU========')
+def math(a,b):
+    try:
+        print(a\\b)
+    except:
+        print('sayiyi sifira böldün sonuç=0')
+math(0,0)
+
+
+
+
+
+
+
+
+
+
+from asli import *
+import random
+A=[['Doğa','irem','Benan','Aslı','Benan','Aslı'']
+['Doğa','irem','Benan','Aslı']
+['Doğa','irem','Benan','Aslı''Benan']]
+
+B=['Doğa','irem','Benan','Aslı''Benan','Aslı']
+for i in B
+    print(i)
+sayac=0
+for dizi in A:
+    for isim in dizi:
+        print(isim)
+        sayac+=1
+        print(sayac)
+
+y=alper(A)
+print(y)
+print(type(y))
+
+z=alper2(A)
+print(y)
+print(type(y))
+
+from asli import *
+import random
+while True:
+    rsi_= ramdom.randint(1, 100)
+    print(rsi_)
+    trade(rsi_)
